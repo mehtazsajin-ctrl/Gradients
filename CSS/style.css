@@ -1,0 +1,12 @@
+#myDiv{
+    width:1000px;
+    height:500px;
+    border:5px solid black;
+    background: linear-gradient(to bottom, red, yellow, green, cyan, blue, violet, purple, pink);
+}
+#yourDiv{
+    width:1000px;
+    height:500px;
+    border:5px solid black;
+    background: radial-gradient( maroon, gold, green, silver, darkgray, turquoise, purple, pink);
+}
